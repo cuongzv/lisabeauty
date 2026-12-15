@@ -6,8 +6,8 @@
     document.documentElement.lang = (lang === 'pt') ? 'pt-PT' : 'en';
     const md = document.querySelector('meta[name="description"]');
     if (md) md.setAttribute('content', lang === 'pt'
-      ? 'Lisa Beauty — salão de unhas em Cascais e Algés. Manicure, pedicure, extensões de gel e acrílico, nail art e extensões de pestanas. Marque pelo WhatsApp: +351 936 693 839.'
-      : 'Lisa Beauty — nail salon in Cascais and Algés, Portugal. Manicure, pedicure, gel & acrylic extensions, nail art and lash extensions. Book via WhatsApp: +351 936 693 839.');
+      ? 'Salão de unhas em Cascais e Algés: manicure, pedicure, gel, acrílico, nail art e pestanas. Marque pelo WhatsApp +351 936 693 839.'
+      : 'Nail salon in Cascais & Algés: manicure, pedicure, gel & acrylic extensions, nail art and lash extensions. Book on WhatsApp +351 936 693 839.');
     document.getElementById('btn-pt').classList.toggle('active', lang === 'pt');
     document.getElementById('btn-en').classList.toggle('active', lang === 'en');
 
